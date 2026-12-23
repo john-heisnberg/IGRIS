@@ -1,5 +1,0 @@
-Initial explicit-value checks only; extracted line numbers are not original document page numbers. Conflicting values require manual review. Not a full AD audit.
-AD-SMB-001 | Fail | Mandatory SMB signing | [{"file": "examples/sample.txt", "extracted_line": 1, "value": "false", "evidence": "RequireSecuritySignature : False"}] | Microsoft SMB signing guidance | Mandatory SMB signing; verify applicability and effective policy.
-AD-LDAP-001 | Pass | LDAP server signing required | [{"file": "examples/sample.txt", "extracted_line": 2, "value": "2", "evidence": "LDAPServerIntegrity : 2"}] | Microsoft LDAP signing guidance | LDAP server signing required; verify applicability and effective policy.
-AD-PWD-001 | Not Assessed | Reversible password encryption disabled | [] | Microsoft password policy guidance | Reversible password encryption disabled; verify applicability and effective policy.
-[]

@@ -1,2 +1,0 @@
-RequireSecuritySignature : False
-LDAPServerIntegrity : 2
